@@ -1,0 +1,4 @@
+mir_velosipedov.db
+__pycache__/
+*.pyc
+.vscode/
